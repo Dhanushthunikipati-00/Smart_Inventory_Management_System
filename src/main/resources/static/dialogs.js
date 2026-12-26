@@ -215,7 +215,7 @@ function productForm(catalog, p, done) {
     </div>
     <div id="newCategory" ${empty ? '' : 'hidden'}>${field('New category name','categoryName','','maxlength="50"')}</div>
     <div class="field-row">
-      ${field('Unit price ($)','price',p?.price.toFixed(2),'type="number" min="0" max="9999999999.99" step="0.01" placeholder="0.00"')}
+      ${field('Unit price (₹)','price',p?.price.toFixed(2),'type="number" min="0" max="9999999999.99" step="0.01" placeholder="0.00"')}
       ${p ? integer('Quantity','quantity',p.quantity,'disabled') : integer('Opening quantity','quantity',0)}
     </div>
     ${integer('Low-stock threshold','threshold',p?.threshold ?? catalog.store.defaultThreshold)}

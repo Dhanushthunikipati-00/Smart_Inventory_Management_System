@@ -3,7 +3,8 @@ export const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 export const icon = (name, size = '') =>
   `<svg class="icon ${size}" aria-hidden="true"><use href="icons.svg#${name}"/></svg>`;
-export const money = value => new Intl.NumberFormat('en-US', {style: 'currency', currency: 'USD'}).format(value);
+const rupees = new Intl.NumberFormat('en-IN', {style: 'currency', currency: 'INR'});
+export const money = value => rupees.format(value);
 export const number = value => value.toLocaleString('en-US');
 export const statuses = {IN_STOCK: 'In stock', LOW_STOCK: 'Low stock', OUT_OF_STOCK: 'Out of stock'};
 export const kinds = {IN: 'Stock in', OUT: 'Stock out', OPENING: 'Opening stock', REMOVED: 'Removed'};

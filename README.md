@@ -1,6 +1,6 @@
 # Stockmart
 
-A Spring Boot inventory management system for a single store. The web dashboard, REST API, product photos and H2 database run in one Java application. Prices are in US dollars. Notifications appear in the app.
+A Spring Boot inventory management system for a single store. The web dashboard, REST API, product photos and H2 database run in one Java application. Prices and inventory values are in Indian rupees (INR). Notifications appear in the app.
 
 ## Run the executable JAR
 
@@ -48,7 +48,8 @@ Click a product name for details or use the row menu to edit or delete it. Editi
 - `InventoryController` maps the endpoints. `InventoryService` owns transactions, queries and business rules. `schema.sql` creates the H2 tables. `StoreInitializer` handles first launch.
 - Stock changes lock the affected product row before reading its balance. The new balance and movement commit together. Units are whole numbers and stock cannot go negative.
 - The alert list reflects current stock. Zero takes precedence over low stock. An acknowledgment lasts until the status changes. The browser checks for updates every 30 seconds while visible and outside a dialog.
-- The inventory value is the sum of quantity times unit price. The server uses decimal arithmetic for money.
+- The inventory value is the sum of quantity times unit price. The server uses decimal arithmetic for money. The dashboard shows amounts such as ₹1,23,456.78. The API and CSV export use numeric amounts in rupees.
+- Existing price values are preserved when upgrading. Review previously entered prices if they were in a different currency. The app does not apply an exchange rate.
 - Tests use an isolated in-memory H2 database. They cover validation, rollback, history, alerts, category integrity and concurrent stock withdrawals.
 - Local data is stored in `./data/stockmart.mv.db`. Shut down the application before copying the file for backup. Only one running instance should open a given file.
 

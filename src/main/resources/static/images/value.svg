@@ -19,7 +19,7 @@
   <ellipse cx="82" cy="61" rx="17" ry="21.5" fill="#eda12c"/>
   <ellipse cx="86" cy="61" rx="17" ry="21.5" fill="url(#c)" stroke="#ffdf7d" stroke-width="1.5"/>
   <ellipse cx="86" cy="61" rx="13" ry="17.5" fill="none" stroke="#f2ab3b" stroke-width="1.25"/>
-  <path d="M90 55c-6-4-12 4-4 6s3 11-4 6.5M86 51.5v19" fill="none" stroke="#fff8df" stroke-width="3" stroke-linecap="round"/>
+  <path d="M80 52h12M80 57h12M82 52c10 0 10 10 0 10h-1l9 9" fill="none" stroke="#fff8df" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
  </g>
  <path d="M19 16v7m-3.5-3.5h7m66-8v5m-2.5-2.5h5" stroke="#79d5b7" stroke-width="2.2" stroke-linecap="round"/>
 </svg>

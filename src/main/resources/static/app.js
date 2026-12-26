@@ -248,7 +248,7 @@ function showMenu(anchor, id) {
 
 function exportCsv() {
   const rows = page === 'inventory'
-    ? [['Product','SKU','Category','Unit price (USD)','Quantity','Low stock threshold','Status'],
+    ? [['Product','SKU','Category','Unit price (INR)','Quantity','Low stock threshold','Status'],
        ...filtered().map(p => [p.name, p.sku, p.category, p.price.toFixed(2), p.quantity, p.threshold, statuses[p.status]])]
     : [['Product','SKU','Movement','Change','Balance','Note','Date (UTC)'],
        ...filtered().map(m => [m.productName, m.sku, kinds[m.kind], m.delta, m.balance, m.note, m.createdAt])];
