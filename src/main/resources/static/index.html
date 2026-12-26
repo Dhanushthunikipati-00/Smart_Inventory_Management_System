@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5847e8">
+  <title>Inventory · Stockmart</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inventory"><img src="images/logo.svg" width="34" height="36" alt="">Stockmart</a>
+      <nav aria-label="Main">
+        <a href="#inventory"><svg class="icon" aria-hidden="true"><use href="icons.svg#layout-dashboard"/></svg>Inventory</a>
+        <a href="#movements"><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-left-right"/></svg>Stock movements</a>
+        <a href="#categories"><svg class="icon" aria-hidden="true"><use href="icons.svg#layers"/></svg>Categories</a>
+      </nav>
+      <div class="tools">
+        <button class="bell icon-button" data-action="alerts" aria-label="Notifications" title="Notifications">
+          <svg class="icon" aria-hidden="true"><use href="icons.svg#bell"/></svg><span id="unread" hidden></span>
+        </button>
+        <span class="divider"></span>
+        <button class="store" data-action="store" title="Store settings" aria-label="Store settings">
+          <span class="avatar"><svg class="icon" aria-hidden="true"><use href="icons.svg#store"/></svg></span>
+          <span id="storeName">Main Store</span>
+          <svg class="icon small" aria-hidden="true"><use href="icons.svg#chevron-down"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript>Enable JavaScript to manage inventory.</noscript>
+    <p role="status">Loading inventory…</p>
+  </main>
+  <div id="menu" class="menu" hidden></div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
